@@ -1,5 +1,5 @@
 [versions]
-lib-asset = "2.0.1"
+lib-asset = "2.1.0"
 lib-mustache = "3.0.0"
 lib-license = "4.0.1"
 
